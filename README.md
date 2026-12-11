@@ -28,23 +28,19 @@
 
 ## Profile
 
-Senior Software Engineer with **5+ years of experience** building reliable, high-performance web applications, backend services, and AI-powered products. Proficient in Angular, React, TypeScript, Python, and .NET, with hands-on experience in LLM evaluation, prompt engineering, SFT, RLHF, and AI coding-agent workflows.
+Senior Software Engineer with **6+ years of experience** building reliable, high-performance web applications, backend services, and AI-powered products. Proficient in Angular, React, TypeScript, Python, and .NET, with hands-on experience in LLM evaluation, prompt engineering, SFT, RLHF, and AI coding-agent workflows.
 
 I enjoy turning complex requirements into maintainable products, optimizing application performance, developing internal tools, and improving software quality through automated testing and CI/CD.
 
 ## What I Do
 
-### Product engineering
+* <b>Product engineering:</b> Build full-stack features, REST and GraphQL APIs, internal tools, and data-backed services.
 
-Build full-stack features, REST and GraphQL APIs, internal tools, and data-backed services.
+* <b>AI application development:</b> Build full-stack features, REST and GraphQL APIs, internal tools, and data-backed services.
 
-### AI application development
+* <b>AI application development:</b> Develop LLM-powered workflows, evaluate AI and coding-agent outputs, and apply prompt engineering, SFT, and RLHF.
 
-Develop LLM-powered workflows, evaluate AI and coding-agent outputs, and apply prompt engineering, SFT, and RLHF.
-
-### Quality & delivery
-
-Improve reliability with code reviews, debugging, automated testing, CI/CD, and iterative evaluation.
+* <b>Quality & delivery:</b> Improve reliability with code reviews, debugging, automated testing, CI/CD, and iterative evaluation.
 
 ## Tech Stack
 
